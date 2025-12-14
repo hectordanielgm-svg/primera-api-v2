@@ -1,8 +1,8 @@
-# 📝 API de Tareas
+# API de Tareas
 
-API REST simple para gestionar tareas usando Node.js y Express.js.
+Primera api
 
-## 🚀 Instalación y ejecución
+# Instalación y ejecución
 
 ```bash
 # Instalar dependencias
@@ -14,7 +14,7 @@ npm start
 
 El servidor corre en: `http://localhost:3000`
 
-## 📌 Endpoints
+# Endpoints
 
 | Método | URL | Descripción |
 |--------|-----|-------------|
@@ -24,7 +24,7 @@ El servidor corre en: `http://localhost:3000`
 | PUT | `/api/tareas/:id` | Actualizar tarea |
 | DELETE | `/api/tareas/:id` | Eliminar tarea |
 
-## 🧪 Ejemplos de uso
+# Ejemplos de uso
 
 ### 1. GET - Ver todas las tareas
 
@@ -136,8 +136,7 @@ DELETE http://localhost:3000/api/tareas/2
 
 ---
 
-## 📁 Estructura del proyecto
-
+# estructura
 ```
 primera-api/
 ├── index.js       # Servidor principal
@@ -146,14 +145,14 @@ primera-api/
 └── package.json   # Dependencias
 ```
 
-## ✅ Validaciones
+# Validaciones
 
 - `titulo` y `descripcion` son obligatorios
 - `completada` debe ser `true` o `false`
 - Retorna error 400 si faltan campos
 - Retorna error 404 si no existe la tarea
 
-## 🎯 Decisiones de diseño
+# Decisiones 
 
 **Separación de archivos:** El código se divide en `index.js` (servidor), `routes.js` (rutas) y `data.js` (datos) para mantener el proyecto organizado.
 
@@ -163,5 +162,5 @@ primera-api/
 
 ---
 
-**Autor:** [Tu nombre]  
-**Fecha:** Diciembre 2024
+**Autor:** [DanielG]  
+**Fecha:** Diciembre 2025
